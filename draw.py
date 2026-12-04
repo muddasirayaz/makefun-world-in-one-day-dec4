@@ -77,7 +77,7 @@ lead1 = "US hiring turns negative: −6,000 jobs"
 d.text((MX + 14, y + 30), lead1, font=f_lead, fill=(255, 255, 255))
 f_lead2 = F(SANS, 15)
 lead2 = ("November payrolls fell 6,000 vs +86,000 expected; unemployment eased to 4.0% "
-         "as 178,000 left the labour force. October revised to +144,000.")
+         "as 178,000 left the labour force. Wages +0.2%; October revised to +144,000.")
 for i, line in enumerate(wrap(lead2, f_lead2, CW - 240)):
     d.text((MX + 14, y + 72 + i * 19), line, font=f_lead2, fill=(230, 233, 240))
 f_big = F(SERIF_B, 44)
